@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.sui/
+.solana/
+build/
+anchor-target/
+*.log
+.env.local
+Cargo.lock
+target/
